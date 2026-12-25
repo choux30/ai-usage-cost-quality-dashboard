@@ -1,0 +1,1046 @@
+[
+  {
+    "label": "1000-0",
+    "row": {
+      "input_rate": "12",
+      "output_rate": "36",
+      "cached_rate": "4",
+      "unit": 1000
+    },
+    "events": [
+      {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cached_input_tokens": null,
+        "status": "success"
+      }
+    ],
+    "expected": [
+      "0.000000"
+    ],
+    "total": "0.000000",
+    "reason": "Charge (12 \u00d7 0 + 36 \u00d7 0 \u2212 8 \u00d7 0) / 1000, including any billed failure."
+  },
+  {
+    "label": "1000-1",
+    "row": {
+      "input_rate": "12",
+      "output_rate": "36",
+      "cached_rate": "4",
+      "unit": 1000
+    },
+    "events": [
+      {
+        "input_tokens": 1,
+        "output_tokens": 0,
+        "cached_input_tokens": null,
+        "status": "error"
+      }
+    ],
+    "expected": [
+      "0.012000"
+    ],
+    "total": "0.012000",
+    "reason": "Charge (12 \u00d7 1 + 36 \u00d7 0 \u2212 8 \u00d7 0) / 1000, including any billed failure."
+  },
+  {
+    "label": "1000-2",
+    "row": {
+      "input_rate": "12",
+      "output_rate": "36",
+      "cached_rate": "4",
+      "unit": 1000
+    },
+    "events": [
+      {
+        "input_tokens": 0,
+        "output_tokens": 1,
+        "cached_input_tokens": 0,
+        "status": "success"
+      }
+    ],
+    "expected": [
+      "0.036000"
+    ],
+    "total": "0.036000",
+    "reason": "Charge (12 \u00d7 0 + 36 \u00d7 1 \u2212 8 \u00d7 0) / 1000, including any billed failure."
+  },
+  {
+    "label": "1000-3",
+    "row": {
+      "input_rate": "12",
+      "output_rate": "36",
+      "cached_rate": "4",
+      "unit": 1000
+    },
+    "events": [
+      {
+        "input_tokens": 1,
+        "output_tokens": 1,
+        "cached_input_tokens": 1,
+        "status": "success"
+      }
+    ],
+    "expected": [
+      "0.040000"
+    ],
+    "total": "0.040000",
+    "reason": "Charge (12 \u00d7 1 + 36 \u00d7 1 \u2212 8 \u00d7 1) / 1000, including any billed failure."
+  },
+  {
+    "label": "1000-4",
+    "row": {
+      "input_rate": "12",
+      "output_rate": "36",
+      "cached_rate": "4",
+      "unit": 1000
+    },
+    "events": [
+      {
+        "input_tokens": 999,
+        "output_tokens": 1,
+        "cached_input_tokens": 0,
+        "status": "error"
+      }
+    ],
+    "expected": [
+      "12.024000"
+    ],
+    "total": "12.024000",
+    "reason": "Charge (12 \u00d7 999 + 36 \u00d7 1 \u2212 8 \u00d7 0) / 1000, including any billed failure."
+  },
+  {
+    "label": "1000-5",
+    "row": {
+      "input_rate": "12",
+      "output_rate": "36",
+      "cached_rate": "4",
+      "unit": 1000
+    },
+    "events": [
+      {
+        "input_tokens": 1000,
+        "output_tokens": 1000,
+        "cached_input_tokens": null,
+        "status": "success"
+      }
+    ],
+    "expected": [
+      "48.000000"
+    ],
+    "total": "48.000000",
+    "reason": "Charge (12 \u00d7 1000 + 36 \u00d7 1000 \u2212 8 \u00d7 0) / 1000, including any billed failure."
+  },
+  {
+    "label": "1000-6",
+    "row": {
+      "input_rate": "12",
+      "output_rate": "36",
+      "cached_rate": "4",
+      "unit": 1000
+    },
+    "events": [
+      {
+        "input_tokens": 1001,
+        "output_tokens": 0,
+        "cached_input_tokens": 1000,
+        "status": "success"
+      }
+    ],
+    "expected": [
+      "4.012000"
+    ],
+    "total": "4.012000",
+    "reason": "Charge (12 \u00d7 1001 + 36 \u00d7 0 \u2212 8 \u00d7 1000) / 1000, including any billed failure."
+  },
+  {
+    "label": "1000-7",
+    "row": {
+      "input_rate": "12",
+      "output_rate": "36",
+      "cached_rate": "4",
+      "unit": 1000
+    },
+    "events": [
+      {
+        "input_tokens": 1000000,
+        "output_tokens": 0,
+        "cached_input_tokens": 1000000,
+        "status": "error"
+      }
+    ],
+    "expected": [
+      "4000.000000"
+    ],
+    "total": "4000.000000",
+    "reason": "Charge (12 \u00d7 1000000 + 36 \u00d7 0 \u2212 8 \u00d7 1000000) / 1000, including any billed failure."
+  },
+  {
+    "label": "1000-8",
+    "row": {
+      "input_rate": "12",
+      "output_rate": "36",
+      "cached_rate": "4",
+      "unit": 1000
+    },
+    "events": [
+      {
+        "input_tokens": 8000,
+        "output_tokens": 3000,
+        "cached_input_tokens": 1000,
+        "status": "success"
+      }
+    ],
+    "expected": [
+      "196.000000"
+    ],
+    "total": "196.000000",
+    "reason": "Charge (12 \u00d7 8000 + 36 \u00d7 3000 \u2212 8 \u00d7 1000) / 1000, including any billed failure."
+  },
+  {
+    "label": "1000-9",
+    "row": {
+      "input_rate": "12",
+      "output_rate": "36",
+      "cached_rate": "4",
+      "unit": 1000
+    },
+    "events": [
+      {
+        "input_tokens": 10500,
+        "output_tokens": 2400,
+        "cached_input_tokens": 1000,
+        "status": "success"
+      }
+    ],
+    "expected": [
+      "204.400000"
+    ],
+    "total": "204.400000",
+    "reason": "Charge (12 \u00d7 10500 + 36 \u00d7 2400 \u2212 8 \u00d7 1000) / 1000, including any billed failure."
+  },
+  {
+    "label": "1000-10",
+    "row": {
+      "input_rate": "12",
+      "output_rate": "36",
+      "cached_rate": "4",
+      "unit": 1000
+    },
+    "events": [
+      {
+        "input_tokens": 8500,
+        "output_tokens": 2100,
+        "cached_input_tokens": 1000,
+        "status": "error"
+      }
+    ],
+    "expected": [
+      "169.600000"
+    ],
+    "total": "169.600000",
+    "reason": "Charge (12 \u00d7 8500 + 36 \u00d7 2100 \u2212 8 \u00d7 1000) / 1000, including any billed failure."
+  },
+  {
+    "label": "1000-11",
+    "row": {
+      "input_rate": "12",
+      "output_rate": "36",
+      "cached_rate": "4",
+      "unit": 1000
+    },
+    "events": [
+      {
+        "input_tokens": 999999999,
+        "output_tokens": 7,
+        "cached_input_tokens": 88888888,
+        "status": "success"
+      }
+    ],
+    "expected": [
+      "11288889.136000"
+    ],
+    "total": "11288889.136000",
+    "reason": "Charge (12 \u00d7 999999999 + 36 \u00d7 7 \u2212 8 \u00d7 88888888) / 1000, including any billed failure."
+  },
+  {
+    "label": "1000000-0",
+    "row": {
+      "input_rate": "12",
+      "output_rate": "36",
+      "cached_rate": "4",
+      "unit": 1000000
+    },
+    "events": [
+      {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cached_input_tokens": null,
+        "status": "success"
+      }
+    ],
+    "expected": [
+      "0.000000"
+    ],
+    "total": "0.000000",
+    "reason": "Charge (12 \u00d7 0 + 36 \u00d7 0 \u2212 8 \u00d7 0) / 1000000, including any billed failure."
+  },
+  {
+    "label": "1000000-1",
+    "row": {
+      "input_rate": "12",
+      "output_rate": "36",
+      "cached_rate": "4",
+      "unit": 1000000
+    },
+    "events": [
+      {
+        "input_tokens": 1,
+        "output_tokens": 0,
+        "cached_input_tokens": null,
+        "status": "error"
+      }
+    ],
+    "expected": [
+      "0.000012"
+    ],
+    "total": "0.000012",
+    "reason": "Charge (12 \u00d7 1 + 36 \u00d7 0 \u2212 8 \u00d7 0) / 1000000, including any billed failure."
+  },
+  {
+    "label": "1000000-2",
+    "row": {
+      "input_rate": "12",
+      "output_rate": "36",
+      "cached_rate": "4",
+      "unit": 1000000
+    },
+    "events": [
+      {
+        "input_tokens": 0,
+        "output_tokens": 1,
+        "cached_input_tokens": 0,
+        "status": "success"
+      }
+    ],
+    "expected": [
+      "0.000036"
+    ],
+    "total": "0.000036",
+    "reason": "Charge (12 \u00d7 0 + 36 \u00d7 1 \u2212 8 \u00d7 0) / 1000000, including any billed failure."
+  },
+  {
+    "label": "1000000-3",
+    "row": {
+      "input_rate": "12",
+      "output_rate": "36",
+      "cached_rate": "4",
+      "unit": 1000000
+    },
+    "events": [
+      {
+        "input_tokens": 1,
+        "output_tokens": 1,
+        "cached_input_tokens": 1,
+        "status": "success"
+      }
+    ],
+    "expected": [
+      "0.000040"
+    ],
+    "total": "0.000040",
+    "reason": "Charge (12 \u00d7 1 + 36 \u00d7 1 \u2212 8 \u00d7 1) / 1000000, including any billed failure."
+  },
+  {
+    "label": "1000000-4",
+    "row": {
+      "input_rate": "12",
+      "output_rate": "36",
+      "cached_rate": "4",
+      "unit": 1000000
+    },
+    "events": [
+      {
+        "input_tokens": 999,
+        "output_tokens": 1,
+        "cached_input_tokens": 0,
+        "status": "error"
+      }
+    ],
+    "expected": [
+      "0.012024"
+    ],
+    "total": "0.012024",
+    "reason": "Charge (12 \u00d7 999 + 36 \u00d7 1 \u2212 8 \u00d7 0) / 1000000, including any billed failure."
+  },
+  {
+    "label": "1000000-5",
+    "row": {
+      "input_rate": "12",
+      "output_rate": "36",
+      "cached_rate": "4",
+      "unit": 1000000
+    },
+    "events": [
+      {
+        "input_tokens": 1000,
+        "output_tokens": 1000,
+        "cached_input_tokens": null,
+        "status": "success"
+      }
+    ],
+    "expected": [
+      "0.048000"
+    ],
+    "total": "0.048000",
+    "reason": "Charge (12 \u00d7 1000 + 36 \u00d7 1000 \u2212 8 \u00d7 0) / 1000000, including any billed failure."
+  },
+  {
+    "label": "1000000-6",
+    "row": {
+      "input_rate": "12",
+      "output_rate": "36",
+      "cached_rate": "4",
+      "unit": 1000000
+    },
+    "events": [
+      {
+        "input_tokens": 1001,
+        "output_tokens": 0,
+        "cached_input_tokens": 1000,
+        "status": "success"
+      }
+    ],
+    "expected": [
+      "0.004012"
+    ],
+    "total": "0.004012",
+    "reason": "Charge (12 \u00d7 1001 + 36 \u00d7 0 \u2212 8 \u00d7 1000) / 1000000, including any billed failure."
+  },
+  {
+    "label": "1000000-7",
+    "row": {
+      "input_rate": "12",
+      "output_rate": "36",
+      "cached_rate": "4",
+      "unit": 1000000
+    },
+    "events": [
+      {
+        "input_tokens": 1000000,
+        "output_tokens": 0,
+        "cached_input_tokens": 1000000,
+        "status": "error"
+      }
+    ],
+    "expected": [
+      "4.000000"
+    ],
+    "total": "4.000000",
+    "reason": "Charge (12 \u00d7 1000000 + 36 \u00d7 0 \u2212 8 \u00d7 1000000) / 1000000, including any billed failure."
+  },
+  {
+    "label": "1000000-8",
+    "row": {
+      "input_rate": "12",
+      "output_rate": "36",
+      "cached_rate": "4",
+      "unit": 1000000
+    },
+    "events": [
+      {
+        "input_tokens": 8000,
+        "output_tokens": 3000,
+        "cached_input_tokens": 1000,
+        "status": "success"
+      }
+    ],
+    "expected": [
+      "0.196000"
+    ],
+    "total": "0.196000",
+    "reason": "Charge (12 \u00d7 8000 + 36 \u00d7 3000 \u2212 8 \u00d7 1000) / 1000000, including any billed failure."
+  },
+  {
+    "label": "1000000-9",
+    "row": {
+      "input_rate": "12",
+      "output_rate": "36",
+      "cached_rate": "4",
+      "unit": 1000000
+    },
+    "events": [
+      {
+        "input_tokens": 10500,
+        "output_tokens": 2400,
+        "cached_input_tokens": 1000,
+        "status": "success"
+      }
+    ],
+    "expected": [
+      "0.204400"
+    ],
+    "total": "0.204400",
+    "reason": "Charge (12 \u00d7 10500 + 36 \u00d7 2400 \u2212 8 \u00d7 1000) / 1000000, including any billed failure."
+  },
+  {
+    "label": "1000000-10",
+    "row": {
+      "input_rate": "12",
+      "output_rate": "36",
+      "cached_rate": "4",
+      "unit": 1000000
+    },
+    "events": [
+      {
+        "input_tokens": 8500,
+        "output_tokens": 2100,
+        "cached_input_tokens": 1000,
+        "status": "error"
+      }
+    ],
+    "expected": [
+      "0.169600"
+    ],
+    "total": "0.169600",
+    "reason": "Charge (12 \u00d7 8500 + 36 \u00d7 2100 \u2212 8 \u00d7 1000) / 1000000, including any billed failure."
+  },
+  {
+    "label": "1000000-11",
+    "row": {
+      "input_rate": "12",
+      "output_rate": "36",
+      "cached_rate": "4",
+      "unit": 1000000
+    },
+    "events": [
+      {
+        "input_tokens": 999999999,
+        "output_tokens": 7,
+        "cached_input_tokens": 88888888,
+        "status": "success"
+      }
+    ],
+    "expected": [
+      "11288.889136"
+    ],
+    "total": "11288.889136",
+    "reason": "Charge (12 \u00d7 999999999 + 36 \u00d7 7 \u2212 8 \u00d7 88888888) / 1000000, including any billed failure."
+  },
+  {
+    "label": "tie-0",
+    "row": {
+      "input_rate": "0",
+      "output_rate": "1",
+      "unit": 1000000
+    },
+    "events": [
+      {
+        "input_tokens": 1,
+        "output_tokens": 0
+      },
+      {
+        "input_tokens": 1,
+        "output_tokens": 0
+      },
+      {
+        "input_tokens": 1,
+        "output_tokens": 0
+      }
+    ],
+    "expected": [
+      "0.000000",
+      "0.000000",
+      "0.000000"
+    ],
+    "total": "0.000000",
+    "reason": "Round 0 microdollars half up for each of three calls before summing."
+  },
+  {
+    "label": "tie-0.001",
+    "row": {
+      "input_rate": "0.001",
+      "output_rate": "1",
+      "unit": 1000000
+    },
+    "events": [
+      {
+        "input_tokens": 1,
+        "output_tokens": 0
+      },
+      {
+        "input_tokens": 1,
+        "output_tokens": 0
+      },
+      {
+        "input_tokens": 1,
+        "output_tokens": 0
+      }
+    ],
+    "expected": [
+      "0.000000",
+      "0.000000",
+      "0.000000"
+    ],
+    "total": "0.000000",
+    "reason": "Round 0.001 microdollars half up for each of three calls before summing."
+  },
+  {
+    "label": "tie-0.49",
+    "row": {
+      "input_rate": "0.49",
+      "output_rate": "1",
+      "unit": 1000000
+    },
+    "events": [
+      {
+        "input_tokens": 1,
+        "output_tokens": 0
+      },
+      {
+        "input_tokens": 1,
+        "output_tokens": 0
+      },
+      {
+        "input_tokens": 1,
+        "output_tokens": 0
+      }
+    ],
+    "expected": [
+      "0.000000",
+      "0.000000",
+      "0.000000"
+    ],
+    "total": "0.000000",
+    "reason": "Round 0.49 microdollars half up for each of three calls before summing."
+  },
+  {
+    "label": "tie-0.499999999",
+    "row": {
+      "input_rate": "0.499999999",
+      "output_rate": "1",
+      "unit": 1000000
+    },
+    "events": [
+      {
+        "input_tokens": 1,
+        "output_tokens": 0
+      },
+      {
+        "input_tokens": 1,
+        "output_tokens": 0
+      },
+      {
+        "input_tokens": 1,
+        "output_tokens": 0
+      }
+    ],
+    "expected": [
+      "0.000000",
+      "0.000000",
+      "0.000000"
+    ],
+    "total": "0.000000",
+    "reason": "Round 0.499999999 microdollars half up for each of three calls before summing."
+  },
+  {
+    "label": "tie-0.5",
+    "row": {
+      "input_rate": "0.5",
+      "output_rate": "1",
+      "unit": 1000000
+    },
+    "events": [
+      {
+        "input_tokens": 1,
+        "output_tokens": 0
+      },
+      {
+        "input_tokens": 1,
+        "output_tokens": 0
+      },
+      {
+        "input_tokens": 1,
+        "output_tokens": 0
+      }
+    ],
+    "expected": [
+      "0.000001",
+      "0.000001",
+      "0.000001"
+    ],
+    "total": "0.000003",
+    "reason": "Round 0.5 microdollars half up for each of three calls before summing."
+  },
+  {
+    "label": "tie-0.500000001",
+    "row": {
+      "input_rate": "0.500000001",
+      "output_rate": "1",
+      "unit": 1000000
+    },
+    "events": [
+      {
+        "input_tokens": 1,
+        "output_tokens": 0
+      },
+      {
+        "input_tokens": 1,
+        "output_tokens": 0
+      },
+      {
+        "input_tokens": 1,
+        "output_tokens": 0
+      }
+    ],
+    "expected": [
+      "0.000001",
+      "0.000001",
+      "0.000001"
+    ],
+    "total": "0.000003",
+    "reason": "Round 0.500000001 microdollars half up for each of three calls before summing."
+  },
+  {
+    "label": "tie-0.51",
+    "row": {
+      "input_rate": "0.51",
+      "output_rate": "1",
+      "unit": 1000000
+    },
+    "events": [
+      {
+        "input_tokens": 1,
+        "output_tokens": 0
+      },
+      {
+        "input_tokens": 1,
+        "output_tokens": 0
+      },
+      {
+        "input_tokens": 1,
+        "output_tokens": 0
+      }
+    ],
+    "expected": [
+      "0.000001",
+      "0.000001",
+      "0.000001"
+    ],
+    "total": "0.000003",
+    "reason": "Round 0.51 microdollars half up for each of three calls before summing."
+  },
+  {
+    "label": "tie-1.49",
+    "row": {
+      "input_rate": "1.49",
+      "output_rate": "1",
+      "unit": 1000000
+    },
+    "events": [
+      {
+        "input_tokens": 1,
+        "output_tokens": 0
+      },
+      {
+        "input_tokens": 1,
+        "output_tokens": 0
+      },
+      {
+        "input_tokens": 1,
+        "output_tokens": 0
+      }
+    ],
+    "expected": [
+      "0.000001",
+      "0.000001",
+      "0.000001"
+    ],
+    "total": "0.000003",
+    "reason": "Round 1.49 microdollars half up for each of three calls before summing."
+  },
+  {
+    "label": "tie-1.5",
+    "row": {
+      "input_rate": "1.5",
+      "output_rate": "1",
+      "unit": 1000000
+    },
+    "events": [
+      {
+        "input_tokens": 1,
+        "output_tokens": 0
+      },
+      {
+        "input_tokens": 1,
+        "output_tokens": 0
+      },
+      {
+        "input_tokens": 1,
+        "output_tokens": 0
+      }
+    ],
+    "expected": [
+      "0.000002",
+      "0.000002",
+      "0.000002"
+    ],
+    "total": "0.000006",
+    "reason": "Round 1.5 microdollars half up for each of three calls before summing."
+  },
+  {
+    "label": "tie-2.5",
+    "row": {
+      "input_rate": "2.5",
+      "output_rate": "1",
+      "unit": 1000000
+    },
+    "events": [
+      {
+        "input_tokens": 1,
+        "output_tokens": 0
+      },
+      {
+        "input_tokens": 1,
+        "output_tokens": 0
+      },
+      {
+        "input_tokens": 1,
+        "output_tokens": 0
+      }
+    ],
+    "expected": [
+      "0.000003",
+      "0.000003",
+      "0.000003"
+    ],
+    "total": "0.000009",
+    "reason": "Round 2.5 microdollars half up for each of three calls before summing."
+  },
+  {
+    "label": "tie-3.333333333",
+    "row": {
+      "input_rate": "3.333333333",
+      "output_rate": "1",
+      "unit": 1000000
+    },
+    "events": [
+      {
+        "input_tokens": 1,
+        "output_tokens": 0
+      },
+      {
+        "input_tokens": 1,
+        "output_tokens": 0
+      },
+      {
+        "input_tokens": 1,
+        "output_tokens": 0
+      }
+    ],
+    "expected": [
+      "0.000003",
+      "0.000003",
+      "0.000003"
+    ],
+    "total": "0.000009",
+    "reason": "Round 3.333333333 microdollars half up for each of three calls before summing."
+  },
+  {
+    "label": "tie-1000.999999",
+    "row": {
+      "input_rate": "1000.999999",
+      "output_rate": "1",
+      "unit": 1000000
+    },
+    "events": [
+      {
+        "input_tokens": 1,
+        "output_tokens": 0
+      },
+      {
+        "input_tokens": 1,
+        "output_tokens": 0
+      },
+      {
+        "input_tokens": 1,
+        "output_tokens": 0
+      }
+    ],
+    "expected": [
+      "0.001001",
+      "0.001001",
+      "0.001001"
+    ],
+    "total": "0.003003",
+    "reason": "Round 1000.999999 microdollars half up for each of three calls before summing."
+  },
+  {
+    "label": "cache-None",
+    "row": {
+      "input_rate": "12",
+      "cached_rate": null,
+      "output_rate": "1",
+      "unit": 1000
+    },
+    "events": [
+      {
+        "input_tokens": 500,
+        "cached_input_tokens": 500,
+        "output_tokens": 100
+      }
+    ],
+    "expected": [
+      "6.100000"
+    ],
+    "total": "6.100000",
+    "reason": "Half a unit at the fallback input rate plus one tenth for output."
+  },
+  {
+    "label": "cache-0",
+    "row": {
+      "input_rate": "12",
+      "cached_rate": "0",
+      "output_rate": "1",
+      "unit": 1000
+    },
+    "events": [
+      {
+        "input_tokens": 500,
+        "cached_input_tokens": 500,
+        "output_tokens": 100
+      }
+    ],
+    "expected": [
+      "0.100000"
+    ],
+    "total": "0.100000",
+    "reason": "Half a unit at 0 plus one tenth for output."
+  },
+  {
+    "label": "cache-0.25",
+    "row": {
+      "input_rate": "12",
+      "cached_rate": "0.25",
+      "output_rate": "1",
+      "unit": 1000
+    },
+    "events": [
+      {
+        "input_tokens": 500,
+        "cached_input_tokens": 500,
+        "output_tokens": 100
+      }
+    ],
+    "expected": [
+      "0.225000"
+    ],
+    "total": "0.225000",
+    "reason": "Half a unit at 0.25 plus one tenth for output."
+  },
+  {
+    "label": "cache-1",
+    "row": {
+      "input_rate": "12",
+      "cached_rate": "1",
+      "output_rate": "1",
+      "unit": 1000
+    },
+    "events": [
+      {
+        "input_tokens": 500,
+        "cached_input_tokens": 500,
+        "output_tokens": 100
+      }
+    ],
+    "expected": [
+      "0.600000"
+    ],
+    "total": "0.600000",
+    "reason": "Half a unit at 1 plus one tenth for output."
+  },
+  {
+    "label": "cache-2",
+    "row": {
+      "input_rate": "12",
+      "cached_rate": "2",
+      "output_rate": "1",
+      "unit": 1000
+    },
+    "events": [
+      {
+        "input_tokens": 500,
+        "cached_input_tokens": 500,
+        "output_tokens": 100
+      }
+    ],
+    "expected": [
+      "1.100000"
+    ],
+    "total": "1.100000",
+    "reason": "Half a unit at 2 plus one tenth for output."
+  },
+  {
+    "label": "cache-3.5",
+    "row": {
+      "input_rate": "12",
+      "cached_rate": "3.5",
+      "output_rate": "1",
+      "unit": 1000
+    },
+    "events": [
+      {
+        "input_tokens": 500,
+        "cached_input_tokens": 500,
+        "output_tokens": 100
+      }
+    ],
+    "expected": [
+      "1.850000"
+    ],
+    "total": "1.850000",
+    "reason": "Half a unit at 3.5 plus one tenth for output."
+  },
+  {
+    "label": "cache-7.2",
+    "row": {
+      "input_rate": "12",
+      "cached_rate": "7.2",
+      "output_rate": "1",
+      "unit": 1000
+    },
+    "events": [
+      {
+        "input_tokens": 500,
+        "cached_input_tokens": 500,
+        "output_tokens": 100
+      }
+    ],
+    "expected": [
+      "3.700000"
+    ],
+    "total": "3.700000",
+    "reason": "Half a unit at 7.2 plus one tenth for output."
+  },
+  {
+    "label": "cache-12",
+    "row": {
+      "input_rate": "12",
+      "cached_rate": "12",
+      "output_rate": "1",
+      "unit": 1000
+    },
+    "events": [
+      {
+        "input_tokens": 500,
+        "cached_input_tokens": 500,
+        "output_tokens": 100
+      }
+    ],
+    "expected": [
+      "6.100000"
+    ],
+    "total": "6.100000",
+    "reason": "Half a unit at 12 plus one tenth for output."
+  }
+]

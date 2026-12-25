@@ -1,0 +1,13 @@
+.env*
+.venv/
+*.py[cod]
+__pycache__/
+*.egg-info/
+node_modules/
+dist/
+build/
+test-results/
+playwright-report/
+.*_cache/
+seed.json
+.DS_Store

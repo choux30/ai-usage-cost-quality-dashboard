@@ -1,0 +1,2 @@
+id,application,feature,provider,model,day,metric,numerator,denominator,source
+QX001,Example App,Summary,Northstar,Atlas Large,2026-12-20,eval_pass_rate,95,100,Example

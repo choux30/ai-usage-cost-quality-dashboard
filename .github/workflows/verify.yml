@@ -1,0 +1,54 @@
+name: Verify Relay
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_DB: relay_test
+          POSTGRES_PASSWORD: ephemeral_ci
+        options: >-
+          --health-cmd "pg_isready -U postgres" --health-interval 3s
+          --health-timeout 5s --health-retries 20
+        ports: ['5432:5432']
+    env:
+      DATABASE_URL: postgresql://postgres:ephemeral_ci@127.0.0.1:5432/relay_test
+      READER_KEY: ci-fixture-reader
+      WRITER_KEY: ci-fixture-writer
+      DEMO_SEED: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - name: Install, lint and check types
+        working-directory: backend
+        run: |
+          python -m pip install '.[test]'
+          ruff check app tests seeds
+          mypy app --ignore-missing-imports
+      - name: Migrate empty database, run golden gate and integration tests
+        working-directory: backend
+        run: |
+          python -m pytest -q tests/test_pricing_golden.py
+          python -m pytest -q tests/test_service.py
+      - name: Build interface
+        working-directory: frontend
+        run: |
+          npm ci
+          npm run lint
+          npm run build
+          npx playwright install --with-deps chromium
+      - name: Exercise the seeded dashboard
+        run: |
+          (cd backend && python -m uvicorn app.main:app --port 8000) &
+          curl --retry 15 --retry-connrefused --retry-delay 2 --fail -sS http://127.0.0.1:8000/ >/dev/null
+          cd frontend
+          npm test
