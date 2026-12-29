@@ -2,6 +2,8 @@ This is a cost estimation and quality analytics tool built on synthetic and impo
 
 # Relay | AI usage cost and quality dashboard
 
+**[Live demo](https://relay.kaseymerschoff.com/)** · Offline replay of saved synthetic results; the full service runs locally.
+
 On December 5, the synthetic Benefits Navigator switched from Atlas Large to Atlas Small. The same 100 tasks cost **40% less**. Yet successful tasks fell from 90 to 56, and the price of one success fell just **3.6%**, from $0.1884 to $0.1817. A separate benchmark fell from 93 to 82 passes in 100 cases. The two measures answer different questions. One measures completion in the usage log. The other measures quality in a controlled test.
 
 [Open the read-only demo](Relay.html) by saving the HTML file and opening it in a current browser. All data, scripts and fonts are embedded. The demo needs no account, credentials or network. On iOS a file preview may suppress scripts. Use a desktop browser for the offline file if that happens.
